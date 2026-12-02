@@ -1,0 +1,21 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+*.apks
+
+# Local SDK, IDE and device captures
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.hprof
+
+# Local signing credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties

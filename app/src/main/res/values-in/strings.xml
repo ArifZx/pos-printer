@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POS Printer</string>
+    <string name="print_service_label">Driver POS Printer</string>
+
+    <!-- Header / navigation -->
+    <string name="settings">Pengaturan</string>
+    <string name="back">Kembali</string>
+    <string name="change">Ubah</string>
+    <string name="section_printer">Printer</string>
+    <string name="status_printer">Printer: %1$s  •  %2$s</string>
+    <string name="not_set">belum diatur</string>
+
+    <!-- Print tab -->
+    <string name="mode_text">Teks</string>
+    <string name="mode_pdf">PDF</string>
+    <string name="mode_image">Gambar</string>
+    <string name="text_label">Teks yang akan dicetak</string>
+    <string name="align_left">Kiri</string>
+    <string name="align_center">Tengah</string>
+    <string name="align_right">Kanan</string>
+    <string name="size_normal">Normal</string>
+    <string name="size_tall">Tinggi</string>
+    <string name="size_large">Besar</string>
+    <string name="bold">Tebal</string>
+    <string name="as_image">Cetak sebagai gambar</string>
+    <string name="as_image_hint_off">Mati = font bawaan printer (paling cepat)</string>
+    <string name="as_image_hint_required">Wajib: teks berisi karakter non-ASCII</string>
+    <string name="print">Cetak</string>
+    <string name="printing">Mencetak…</string>
+    <string name="preview">Pratinjau</string>
+    <string name="preview_with_note">Pratinjau (%1$s)</string>
+    <string name="preview_approx">perkiraan, font printer berbeda</string>
+    <string name="preview_pages">maksimal %1$d halaman pertama</string>
+    <string name="preview_failed">Pratinjau tidak dapat ditampilkan</string>
+    <string name="preview_description">Pratinjau cetak</string>
+    <string name="choose_pdf">Pilih PDF</string>
+    <string name="choose_another_pdf">Pilih PDF lain</string>
+    <string name="crop_margins">Potong margin halaman</string>
+    <string name="crop_margins_hint">Membuang ruang kosong di sisi agar halaman A4 memenuhi lebar kertas</string>
+    <string name="choose_image">Pilih gambar</string>
+    <string name="choose_another_image">Pilih gambar lain</string>
+    <string name="dithering">Dithering</string>
+    <string name="dithering_hint">Nyalakan untuk foto, matikan untuk logo / QR / gambar garis</string>
+
+    <!-- Printer tab -->
+    <string name="paper_width">Lebar kertas</string>
+    <string name="paper_option">%1$s (%2$d titik)</string>
+    <string name="connection">Koneksi</string>
+    <string name="conn_bluetooth">Bluetooth</string>
+    <string name="conn_network">WiFi / LAN</string>
+    <string name="conn_usb">USB</string>
+    <string name="bt_permission_needed">Izin Bluetooth diperlukan untuk menampilkan dan menghubungkan printer yang sudah dipasangkan.</string>
+    <string name="bt_grant">Beri izin Bluetooth</string>
+    <string name="bt_off">Bluetooth mati. Nyalakan, lalu ketuk Muat ulang.</string>
+    <string name="bt_no_paired">Belum ada perangkat yang dipasangkan. Pasangkan printer di pengaturan Bluetooth dulu (PIN biasanya 0000 atau 1234).</string>
+    <string name="refresh">Muat ulang</string>
+    <string name="bt_settings">Pengaturan Bluetooth</string>
+    <string name="net_ip">Alamat IP printer</string>
+    <string name="net_port">Port (bawaan 9100)</string>
+    <string name="usb_none">Printer USB tidak ditemukan. Sambungkan dengan kabel OTG, lalu ketuk Muat ulang.</string>
+    <string name="usb_granted">Izin diberikan</string>
+    <string name="usb_tap_to_grant">Ketuk untuk memberi izin</string>
+    <string name="after_printing">Setelah mencetak</string>
+    <string name="feed_lines">Baris kosong</string>
+    <string name="cut_paper">Potong kertas</string>
+    <string name="cut_paper_hint">Hanya untuk printer dengan pemotong otomatis</string>
+    <string name="test_print">Tes cetak</string>
+    <string name="other_apps_title">Cetak dari aplikasi lain</string>
+    <string name="other_apps_body">Aktifkan \"Driver POS Printer\" di pengaturan cetak sistem. Printer akan muncul di dialog Cetak semua aplikasi. Bisa juga lewat Bagikan &gt; POS Printer untuk teks, PDF, dan gambar.</string>
+    <string name="open_print_settings">Buka pengaturan cetak</string>
+    <string name="language">Bahasa</string>
+    <string name="language_system">Sistem</string>
+
+    <!-- Results -->
+    <string name="msg_select_printer">Pilih printer terlebih dahulu</string>
+    <string name="msg_sent">Terkirim ke %1$s</string>
+    <string name="msg_failed">Gagal mencetak</string>
+
+    <!-- Errors -->
+    <string name="err_no_bt_selected">Printer Bluetooth belum dipilih</string>
+    <string name="err_bt_permission">Izin Bluetooth belum diberikan. Buka aplikasi untuk memberi izin.</string>
+    <string name="err_no_bt">Perangkat ini tidak punya Bluetooth</string>
+    <string name="err_bt_off">Bluetooth mati</string>
+    <string name="err_bt_lost">Koneksi Bluetooth terputus saat mencetak</string>
+    <string name="err_bt_connect">Tidak dapat terhubung ke printer Bluetooth. Pastikan printer menyala, dalam jangkauan, dan sudah dipasangkan.</string>
+    <string name="err_no_ip">Alamat IP printer belum diisi</string>
+    <string name="err_net_connect">Tidak dapat terhubung ke %1$s:%2$d</string>
+    <string name="err_no_usb_selected">Printer USB belum dipilih</string>
+    <string name="err_no_usb_host">Perangkat ini tidak mendukung USB host</string>
+    <string name="err_usb_not_connected">Printer USB tidak tersambung</string>
+    <string name="err_usb_permission">Izin USB belum diberikan. Buka aplikasi dan pilih printer lagi.</string>
+    <string name="err_usb_not_printer">Perangkat USB bukan printer</string>
+    <string name="err_usb_open">Tidak dapat membuka printer USB</string>
+    <string name="err_usb_transfer">Transfer USB gagal</string>
+    <string name="err_pdf_password">PDF dilindungi kata sandi</string>
+    <string name="err_pdf_read">PDF tidak dapat dibaca</string>
+    <string name="err_pdf_empty">PDF tidak punya konten yang bisa dicetak</string>
+    <string name="err_image_decode">Gambar tidak dapat dibaca</string>
+    <string name="err_file_open">File tidak dapat dibuka</string>
+    <string name="err_no_data">Tidak ada data dokumen</string>
+
+    <!-- System print service -->
+    <string name="svc_printer_name">POS Printer</string>
+    <string name="svc_not_configured">Belum diatur - buka aplikasi POS Printer</string>
+</resources>

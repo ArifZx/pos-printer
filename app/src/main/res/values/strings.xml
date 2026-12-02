@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POS Printer</string>
+    <string name="print_service_label">POS Printer Driver</string>
+
+    <!-- Header / navigation -->
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="change">Change</string>
+    <string name="section_printer">Printer</string>
+    <string name="status_printer">Printer: %1$s  •  %2$s</string>
+    <string name="not_set">not set</string>
+
+    <!-- Print tab -->
+    <string name="mode_text">Text</string>
+    <string name="mode_pdf">PDF</string>
+    <string name="mode_image">Image</string>
+    <string name="text_label">Text to print</string>
+    <string name="align_left">Left</string>
+    <string name="align_center">Center</string>
+    <string name="align_right">Right</string>
+    <string name="size_normal">Normal</string>
+    <string name="size_tall">Tall</string>
+    <string name="size_large">Large</string>
+    <string name="bold">Bold</string>
+    <string name="as_image">Print as image</string>
+    <string name="as_image_hint_off">Off = printer built-in font (fastest)</string>
+    <string name="as_image_hint_required">Required: text has non-ASCII characters</string>
+    <string name="print">Print</string>
+    <string name="printing">Printing…</string>
+    <string name="preview">Preview</string>
+    <string name="preview_with_note">Preview (%1$s)</string>
+    <string name="preview_approx">approximate, printer font differs</string>
+    <string name="preview_pages">first %1$d pages max</string>
+    <string name="preview_failed">Cannot render preview</string>
+    <string name="preview_description">Print preview</string>
+    <string name="choose_pdf">Choose PDF</string>
+    <string name="choose_another_pdf">Choose another PDF</string>
+    <string name="crop_margins">Crop page margins</string>
+    <string name="crop_margins_hint">Removes side whitespace so A4 pages fill the roll width</string>
+    <string name="choose_image">Choose image</string>
+    <string name="choose_another_image">Choose another image</string>
+    <string name="dithering">Dithering</string>
+    <string name="dithering_hint">On for photos, off for logos / QR / line art</string>
+
+    <!-- Printer tab -->
+    <string name="paper_width">Paper width</string>
+    <string name="paper_option">%1$s (%2$d dots)</string>
+    <string name="connection">Connection</string>
+    <string name="conn_bluetooth">Bluetooth</string>
+    <string name="conn_network">WiFi / LAN</string>
+    <string name="conn_usb">USB</string>
+    <string name="bt_permission_needed">Bluetooth permission is needed to list and connect to paired printers.</string>
+    <string name="bt_grant">Grant Bluetooth permission</string>
+    <string name="bt_off">Bluetooth is off. Turn it on, then tap Refresh.</string>
+    <string name="bt_no_paired">No paired devices. Pair the printer in Bluetooth settings first (PIN is usually 0000 or 1234).</string>
+    <string name="refresh">Refresh</string>
+    <string name="bt_settings">Bluetooth settings</string>
+    <string name="net_ip">Printer IP address</string>
+    <string name="net_port">Port (default 9100)</string>
+    <string name="usb_none">No USB printer found. Connect it with an OTG cable, then tap Refresh.</string>
+    <string name="usb_granted">Permission granted</string>
+    <string name="usb_tap_to_grant">Tap to grant permission</string>
+    <string name="after_printing">After printing</string>
+    <string name="feed_lines">Feed lines</string>
+    <string name="cut_paper">Cut paper</string>
+    <string name="cut_paper_hint">Only for printers with an auto cutter</string>
+    <string name="test_print">Test print</string>
+    <string name="other_apps_title">Print from other apps</string>
+    <string name="other_apps_body">Enable \"POS Printer Driver\" in system print settings. The printer then appears in the Print dialog of any app. You can also use Share &gt; POS Printer for text, PDF and images.</string>
+    <string name="open_print_settings">Open print settings</string>
+    <string name="language">Language</string>
+    <string name="language_system">System</string>
+
+    <!-- Results -->
+    <string name="msg_select_printer">Select a printer first</string>
+    <string name="msg_sent">Sent to %1$s</string>
+    <string name="msg_failed">Print failed</string>
+
+    <!-- Errors -->
+    <string name="err_no_bt_selected">No Bluetooth printer selected</string>
+    <string name="err_bt_permission">Bluetooth permission not granted. Open the app to grant it.</string>
+    <string name="err_no_bt">This device has no Bluetooth</string>
+    <string name="err_bt_off">Bluetooth is off</string>
+    <string name="err_bt_lost">Bluetooth connection lost while printing</string>
+    <string name="err_bt_connect">Cannot connect to Bluetooth printer. Is it on, in range and paired?</string>
+    <string name="err_no_ip">No printer IP address set</string>
+    <string name="err_net_connect">Cannot connect to %1$s:%2$d</string>
+    <string name="err_no_usb_selected">No USB printer selected</string>
+    <string name="err_no_usb_host">This device has no USB host support</string>
+    <string name="err_usb_not_connected">USB printer not connected</string>
+    <string name="err_usb_permission">USB permission not granted. Open the app and select the printer again.</string>
+    <string name="err_usb_not_printer">USB device is not a printer</string>
+    <string name="err_usb_open">Cannot open USB printer</string>
+    <string name="err_usb_transfer">USB transfer failed</string>
+    <string name="err_pdf_password">PDF is password protected</string>
+    <string name="err_pdf_read">Cannot read PDF</string>
+    <string name="err_pdf_empty">PDF has no printable content</string>
+    <string name="err_image_decode">Cannot read image</string>
+    <string name="err_file_open">Cannot open file</string>
+    <string name="err_no_data">No document data</string>
+
+    <!-- System print service -->
+    <string name="svc_printer_name">POS Printer</string>
+    <string name="svc_not_configured">Not configured - open POS Printer app</string>
+</resources>
