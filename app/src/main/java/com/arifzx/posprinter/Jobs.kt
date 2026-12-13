@@ -99,9 +99,10 @@ object Jobs {
 
     private fun tail(cfg: PrinterConfig, out: ByteArrayOutputStream) {
         if (cfg.feedLines > 0) {
-            // ESC d (line feed) + ESC J (dot feed) for printers that ignore one or the other
+            // ESC d + ESC J for printers that ignore one; raw LF for printers that ignore both
             out.write(EscPos.feed(cfg.feedLines))
             out.write(EscPos.feedDots((cfg.feedLines * 24).coerceAtMost(255)))
+            repeat(cfg.feedLines) { out.write(0x0A) }
         }
         if (cfg.cut) out.write(EscPos.CUT)
     }
