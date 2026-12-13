@@ -558,7 +558,7 @@ private fun SettingsPane(cfg: PrinterConfig, setCfg: (PrinterConfig) -> Unit, bu
         Text(stringResource(R.string.feed_lines), Modifier.weight(1f))
         OutlinedButton(onClick = { setCfg(cfg.copy(feedLines = (cfg.feedLines - 1).coerceAtLeast(0))) }) { Text("-") }
         Text(cfg.feedLines.toString())
-        OutlinedButton(onClick = { setCfg(cfg.copy(feedLines = (cfg.feedLines + 1).coerceAtMost(10))) }) { Text("+") }
+        OutlinedButton(onClick = { setCfg(cfg.copy(feedLines = (cfg.feedLines + 1).coerceAtMost(30))) }) { Text("+") }
     }
     SwitchRow(stringResource(R.string.cut_paper), cfg.cut, hint = stringResource(R.string.cut_paper_hint)) { setCfg(cfg.copy(cut = it)) }
 

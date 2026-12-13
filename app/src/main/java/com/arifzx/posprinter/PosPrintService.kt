@@ -117,13 +117,12 @@ class PosPrintService : PrintService() {
                         file.outputStream().use { input.copyTo(it) }
                     }
                     val data = Jobs.pdf(cfg.copy(paper = paper), file, trimSides = false, physicalPage = true)
-                    repeat(copies) {
-                        if (!printJob.isCancelled) Printer.send(this, cfg, data)
-                    }
+                    repeat(copies) { Printer.send(this, cfg, data) }
                 } finally {
                     file.delete()
                 }
             }
+            // All PrintJob calls must be on the main thread
             main.post {
                 runCatching {
                     when {

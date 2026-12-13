@@ -40,6 +40,9 @@ object EscPos {
     fun size(w: Int, h: Int) = byteArrayOf(0x1D, 0x21, (((w - 1) shl 4) or (h - 1)).toByte())
     fun feed(lines: Int) = byteArrayOf(0x1B, 0x64, lines.coerceIn(0, 255).toByte())
 
+    /** Feed paper by dots (1 dot ≈ 0.125 mm at 203 dpi). More reliable on cheap printers. */
+    fun feedDots(dots: Int) = byteArrayOf(0x1B, 0x4A, dots.coerceIn(0, 255).toByte())
+
     /**
      * Converts to 1-bit. [dither] = Floyd-Steinberg (photos); otherwise plain
      * threshold (text, PDF, line art - keeps edges crisp).
