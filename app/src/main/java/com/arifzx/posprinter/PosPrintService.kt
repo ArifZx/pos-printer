@@ -116,7 +116,7 @@ class PosPrintService : PrintService() {
                     ParcelFileDescriptor.AutoCloseInputStream(pfd).use { input ->
                         file.outputStream().use { input.copyTo(it) }
                     }
-                    val data = Jobs.pdf(cfg.copy(paper = paper), file, trimSides = false, physicalPage = true)
+                    val data = Jobs.pdf(cfg.copy(paper = paper), file, trimSides = true, physicalPage = true)
                     repeat(copies) { Printer.send(this, cfg, data) }
                 } finally {
                     file.delete()
